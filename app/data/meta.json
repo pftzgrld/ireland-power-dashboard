@@ -5,9 +5,9 @@
     "NI"
   ],
   "source": "EirGrid Smart Grid Dashboard (observed)",
-  "generated_utc": "2026-12-10T21:16:00.604643+00:00",
-  "window_start_utc": "2026-11-10T22:00:00+00:00",
-  "window_end_utc": "2026-12-10T22:00:00+00:00",
+  "generated_utc": "2026-12-11T22:19:03.397663+00:00",
+  "window_start_utc": "2026-11-11T23:00:00+00:00",
+  "window_end_utc": "2026-12-11T23:00:00+00:00",
   "cadence": "15-minute",
   "has_prices": false,
   "has_solar": false
